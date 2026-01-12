@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>American Truck</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="game-page">
+  <div class="menu-btn" id="menu-btn">☰</div>
+  <div class="sidebar" id="sidebar">
+    <a href="inicio.html">Inicio</a> 
+    <a href="inicio.html">Juegos</a> 
+    <a href="inicio.html">Noticias</a>
+    <a href="inicio.html">Formulario</a>
+    <a href="inicio.html">Animaciones</a>
+    <a href="inicio.html">Discord</a>
+    <a href="inicio.html">Contacto</a>
+  </div>
+
+  <!-- Contenedor gamer centrado -->
+  <div class="american-box">
+    <h1>GTA v</h1>
+
+    <div class="carousel">
+      <div class="carousel-container">
+        <img src="img_gtaV/Captura de pantalla 2025-11-06 212136.png" alt="American Truck 1">
+        <img src="img_gtaV/Captura de pantalla 2025-11-06 212226.png" alt="American Truck 2">
+        <img src="img_gtaV/Captura de pantalla 2025-11-06 212509.png" alt="American Truck 3">
+        <img src="img_gtaV/Captura de pantalla 2025-11-06 213225.png" alt="American Truck 4">
+      </div>
+      <button class="prev" onclick="moveSlide(-1)">❮</button>
+      <button class="next" onclick="moveSlide(1)">❯</button>
+    </div>
+   
+    <p>
+      un juego en el cual vas a poder ir avanzando en misiones comprando vehiculos de todos los tipos y vas a poder comprar casa , armas , y si gustas podras estrellar peatones para desestresarte.
+    </p>
+    <div class="link-button">
+      <a href="https://www.example.com" target="_blank">
+        <button>descargar</button>
+      </a>
+    </div>
+
+  
+  </div>
+
+  <script>
+    let slideIndex = 0;
+    const slides = document.querySelectorAll(".carousel-container img");
+
+    function showSlide(index) {
+      slides.forEach((slide, i) => {
+        slide.style.display = i === index ? "block" : "none";
+      });
+    }
+
+    function moveSlide(step) {
+      slideIndex = (slideIndex + step + slides.length) % slides.length;
+      showSlide(slideIndex);
+    }
+
+    showSlide(slideIndex);
+
+    const menuBtn = document.getElementById("menu-btn");
+    const sidebar = document.getElementById("sidebar");
+    menuBtn.addEventListener("click", () => {
+      sidebar.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>

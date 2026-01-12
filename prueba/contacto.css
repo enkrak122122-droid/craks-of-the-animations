@@ -1,0 +1,172 @@
+/* ======== ESTILO GENERAL ======== */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  background: linear-gradient(135deg, #0d001f, #220044, #0d001f);
+  background-size: 400% 400%;
+  animation: fondoRGB 10s infinite alternate;
+  overflow-x: hidden;
+  border: 10px solid;
+  border-radius: 25px; /* 🔵 Esquinas redondeadas del borde general */
+  border-image: linear-gradient(90deg, red, magenta, cyan, lime, yellow, red) 1;
+  animation: bordeRGB 6s linear infinite;
+  box-sizing: border-box;
+}
+
+/* Animación del fondo */
+@keyframes fondoRGB {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+/* Animación del borde RGB */
+@keyframes bordeRGB {
+  0% { border-image-source: linear-gradient(90deg, red, magenta, cyan, lime, yellow, red); }
+  50% { border-image-source: linear-gradient(270deg, cyan, blue, magenta, red, orange, yellow); }
+  100% { border-image-source: linear-gradient(90deg, red, magenta, cyan, lime, yellow, red); }
+}
+
+/* ======== MENÚ HAMBURGUESA ======== */
+.menu-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  font-size: 2rem;
+  cursor: pointer;
+  background: rgba(20, 0, 40, 0.9);
+  border: 3px solid cyan;
+  border-radius: 12px;
+  padding: 8px 15px;
+  color: cyan;
+  box-shadow: 0 0 20px cyan;
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.menu-btn:hover {
+  box-shadow: 0 0 30px cyan, 0 0 60px cyan inset;
+  transform: scale(1.1);
+}
+
+/* ======== SIDEBAR ======== */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 230px;
+  height: 100vh;
+  background: rgba(20, 0, 40, 0.97);
+  border-right: 3px solid cyan;
+  box-shadow: 0 0 30px cyan;
+  padding-top: 80px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.4s ease;
+  z-index: 999;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.sidebar a {
+  color: cyan;
+  text-decoration: none;
+  font-size: 1.1rem;
+  padding: 12px 25px;
+  transition: all 0.3s;
+  border-left: 3px solid transparent;
+}
+
+.sidebar a:hover {
+  background: rgba(0, 255, 255, 0.1);
+  border-left: 3px solid cyan;
+  padding-left: 30px;
+}
+
+/* ======== CONTENIDO PRINCIPAL ======== */
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  flex-direction: column;
+}
+
+/* ======== FORMULARIO ======== */
+.formulario h1 {
+  color: cyan;
+  text-shadow: 0 0 20px cyan;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  animation: neonTitle 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes neonTitle {
+  from { text-shadow: 0 0 10px cyan, 0 0 20px cyan; }
+  to { text-shadow: 0 0 25px #00ffff, 0 0 50px cyan; }
+}
+
+/* Caja del formulario */
+.formulario-box {
+  background: rgba(10, 0, 25, 0.85);
+  border: 6px solid;
+  border-image: linear-gradient(90deg, red, magenta, cyan, lime, yellow, red) 1;
+  animation: bordeFormulario 6s linear infinite;
+  border-radius: 40px; /* 🔵 Bordes más redondeados del formulario */
+  box-shadow: 0 0 40px cyan;
+  padding: 40px;
+  width: 90%;
+  max-width: 550px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Animación del borde RGB del formulario */
+@keyframes bordeFormulario {
+  0% { border-image-source: linear-gradient(90deg, red, magenta, cyan, lime, yellow, red); }
+  50% { border-image-source: linear-gradient(270deg, cyan, blue, magenta, red, orange, yellow); }
+  100% { border-image-source: linear-gradient(90deg, red, magenta, cyan, lime, yellow, red); }
+}
+
+/* Inputs y textarea */
+.formulario-box input,
+.formulario-box textarea {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 15px;
+  padding: 12px;
+  color: white;
+  font-size: 1rem;
+  outline: none;
+  transition: box-shadow 0.3s;
+}
+
+.formulario-box input:focus,
+.formulario-box textarea:focus {
+  box-shadow: 0 0 15px cyan;
+}
+
+/* Botón */
+.formulario-box button {
+  background: linear-gradient(90deg, cyan, blue);
+  border: none;
+  border-radius: 20px;
+  padding: 14px;
+  color: white;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: bold;
+}
+
+.formulario-box button:hover {
+  background: linear-gradient(90deg, blue, cyan);
+  box-shadow: 0 0 25px cyan;
+  transform: scale(1.05);
+}

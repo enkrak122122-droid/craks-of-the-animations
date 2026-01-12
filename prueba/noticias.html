@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noticias</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="content"> 
+    <section class="section noticias">
+      <h1>Noticias Gamer</h1>
+      <div class="noticia">
+        <h2>🎮 Nueva actualización de GTA V</h2>
+        <p>Rockstar Games acaba de anunciar un parche enorme con mejoras gráficas y nuevas misiones...</p>
+      </div>
+      <div class="noticia">
+        <h2>🔥 Left 4 Dead regresa con remake</h2>
+        <p>Valve confirmó que está trabajando en un remake del clásico juego cooperativo de zombies...</p>
+      </div>
+            <div class="noticia">
+        <h2>🎮 Euro Truck Simulator</h2>
+        <p>Valve confirmó que está trabajando en un remake del clásico juego cooperativo de zombies...</p>
+      </div>
+            <div class="noticia">
+        <h2>🔥 American Truck Simulator</h2>
+        <p>Valve confirmó que está trabajando en un remake del clásico juego cooperativo de zombies...</p>
+      </div>
+            <div class="noticia">
+        <h2>🎮 Left 4 Dead 2</h2>
+        <p>Valve confirmó que está trabajando en un remake del clásico juego cooperativo de zombies...</p>
+    </section>
+  </div>
+  <div class="menu-btn" id="menu-btn">☰</div>
+  <div class="sidebar" id="sidebar">
+    <a href="inicio.html">Inicio</a> 
+    <a href="inicio.html">Juegos</a> 
+    <a href="inicio.html">Noticias</a>
+    <a href="inicio.html">Formulario</a>
+    <a href="inicio.html">Animaciones</a>
+    <a href="inicio.html">Discord</a>
+    <a href="inicio.html">Contacto</a>
+  </div>
+  <script>
+    const menuBtn = document.getElementById("menu-btn");
+    const sidebar = document.getElementById("sidebar");
+    menuBtn.addEventListener("click", () => {
+      sidebar.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>

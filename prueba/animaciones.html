@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kraks Animaciones Gamer 🎮</title>
+  <link rel="stylesheet" href="animaciones.css">
+</head>
+<body>
+
+  <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+  <nav id="sidebar" class="sidebar">
+    <a href="inicio.html">Inicio</a>
+    <a href="inicio.html">Animaciones</a>
+    <a href="inicio.html">Videos</a>
+  </nav>
+
+  <main class="content">
+
+    <!-- INICIO -->
+    <section id="inicio" class="section inicio">
+      <h1>🔥 Bienvenido a Kraks Animaciones Gamer 🔥</h1>
+      <p>El lugar donde las animaciones gamer cobran vida.</p>
+
+      <div class="video-contenedor">
+        <video class="video-principal" src="videos/intro_animaciones.webm" autoplay muted loop></video>
+      </div>
+    </section>
+
+    <!-- ANIMACIONES -->
+    <section id="animaciones" class="section animaciones">
+      <h2>🎬 Animaciones Gamer</h2>
+      <p>Disfruta de las mejores animaciones hechas por los creadores de la pagina y la comunidad</p>
+
+      <div class="galeria-videos">
+        <div class="video-card">
+          <video src="videos/anime.webm" controls></video>
+          <span>Animación #1 - mundo apocaliptico</span>
+        </div>
+        <div class="video-card">
+          <video src="videos/intro_animaciones.webm" controls></video>
+          <span>Animación #2 - Gato vs una Caja</span>
+        </div>
+        <div class="video-card">
+          <video src="videos/anim3.webm" controls></video>
+          <span>Animación #3 - </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEOS -->
+    <section id="videos" class="section videos">
+      <h2>📺 Clips y Trailers</h2>
+      <div class="galeria-videos">
+        <a href="trailer1.html" class="video-card-link">
+          <img src="img/trailer1.jpg" alt="Trailer 1">
+          <span>Trailer #1 - Storm Riders</span>
+        </a>
+        <a href="trailer2.html" class="video-card-link">
+          <img src="img/trailer2.jpg" alt="Trailer 2">
+          <span>Trailer #2 - Cyber Raid</span>
+        </a>
+      </div>
+    </section>
+
+
+  </main>
+  <script>
+    function toggleMenu() {
+      document.getElementById("sidebar").classList.toggle("active");
+    }
+  </script>
+  <div class="fondo-particulas"></div>
+
+</body>
+</html>

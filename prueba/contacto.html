@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario</title>
+  <link rel="stylesheet" href="contacto.css">
+</head>
+<body>
+  <div class="menu-btn" id="menu-btn">☰</div>
+
+  <div class="sidebar" id="sidebar">
+    <a href="inicio.html">Inicio</a>
+    <a href="inicio.html">Juegos</a>
+    <a href="inicio.html">Noticias</a>
+    <a href="inicio.html">Formulario</a>
+    <a href="inicio.html">Animaciones</a>
+    <a href="inicio.html">Discord</a>
+    <a href="inicio.html">Contacto</a>
+  </div>
+
+  <div class="content">
+    <section class="section formulario">
+      <h1>CONTACTO GAMER</h1>
+      <form class="formulario-box">
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="email" placeholder="Tu correo" required>
+        <textarea placeholder="Escribe tu mensaje..." rows="5" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </div>
+  <script>
+    const menuBtn = document.getElementById("menu-btn");
+    const sidebar = document.getElementById("sidebar");
+    menuBtn.addEventListener("click", () => {
+      sidebar.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>

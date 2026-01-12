@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servidores Discord Gamer</title>
+  <link rel="stylesheet" href="discord.css">
+</head>
+<body>
+
+  <!-- Botón menú estilo gamer -->
+  <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+  <!-- Menú lateral -->
+  <nav id="sidebar" class="sidebar">
+    <a href="inicio.html">Inicio</a>
+    <a href="#servidores">Servidores</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- Contenido principal -->
+  <main class="content">
+    <section class="hero">
+      <h1>🎧 Servidores de Discord Gamer</h1>
+      <p>Únete a las mejores comunidades gamer donde las animaciones, los torneos y la diversión nunca paran.</p>
+    </section>
+
+    <section id="servidores" class="discord-section">
+      <h2>🔥 Servidores Recomendados</h2>
+
+      <div class="discord-container">
+
+        <div class="discord-card">
+          <img src="img/discord1.jpg" alt="Servidor Kraks Animaciones">
+          <h3>Kraks Animaciones</h3>
+          <p>La comunidad oficial donde compartimos ideas, renders y animaciones gamer.</p>
+          <a href="https://discord.gg/tuServidor1" target="_blank" class="discord-btn">Unirse</a>
+        </div>
+
+        <div class="discord-card">
+          <img src="img/el_bosque2.PNG" alt="Zona Gamer">
+          <h3>🌱el bosque de los susurros🌱</h3>
+          <p>servidor de discord donde podras unirte a un mundo de cubos pero de terror combocatorias para volverse admin o jugador</p>
+          <a href="https://discord.gg/tuServidor2" target="_blank" class="discord-btn">Unirse</a>
+        </div>
+
+        <div class="discord-card">
+          <img src="img/discord3.jpg" alt="Comunidad Creativa">
+          <h3>Comunidad Creativa 🎨</h3>
+          <p>Aprende edición, animación y diseño junto a otros artistas gamers.</p>
+          <a href="https://discord.gg/FTp598yDkr" target="_blank" class="discord-btn">Unirse</a>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contacto" class="section contacto">
+      <h2>💬 Contacto</h2>
+      <p>¿Tienes un servidor que quieras agregar? Contáctanos y lo incluiremos en nuestra red gamer.</p>
+    </section>
+  </main>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("sidebar").classList.toggle("active");
+    }
+  </script>
+  <div class="fondo-particulas"></div>
+
+</body>
+</html>

@@ -1,0 +1,524 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  background: #0f0f1e;
+  background-attachment: fixed;
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 6px solid transparent; 
+  border-radius: 10px; 
+  animation: rgbBorder 4s linear infinite;
+  pointer-events: none; 
+  box-sizing: border-box;
+  z-index: 9999; 
+}
+
+.menu-btn {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  font-size: 2.4rem;
+  cursor: pointer;
+  color: #0ff;
+  z-index: 1001;
+  padding: 14px;
+  border-radius: 12px;
+  border: 4px solid transparent;
+  background: rgba(20,20,20,0.6);
+  animation: rgbBorder 3s linear infinite;
+  box-shadow: 0 0 18px #0ff;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -220px;
+  width: 220px;
+  height: 100%;
+  background: rgba(10, 10, 30, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 2px 0 10px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+  padding-top: 100px;
+  transition: left 0.3s ease;
+  z-index: 1000;
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.sidebar a {
+  display: block;
+  padding: 18px 25px;
+  margin: 8px 12px;
+  text-decoration: none;
+  color: #0ff;
+  font-weight: bold;
+  border-radius: 10px;
+  background: rgba(0,0,0,0.3);
+  transition: background 0.3s, color 0.3s, transform 0.2s;
+}
+
+.sidebar a:hover {
+  background: #0ff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+.content {
+  padding: 20px;
+  margin-left: 0;
+  transition: margin-left 0.3s ease;
+}
+
+.sidebar.active ~ .content {
+  margin-left: 220px;
+}
+
+.section {
+  min-height: 100vh;
+  padding: 60px 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  text-align: center;
+}
+
+.section h1, .section h2 {
+  color: #0ff;
+  text-shadow: 0 0 12px #0ff;
+}
+
+.inicio {
+  background: url("img/fondo1.jpg") no-repeat center center/cover;
+}
+
+.juegos {
+  background: url("img/fondo2.jpg") no-repeat center center/cover;
+}
+
+.noticias {
+  background: url("img/fondo3.jpg") no-repeat center center/cover;
+}
+
+.contacto {
+  background: url("img/fondo4.jpg") no-repeat center center/cover;
+}
+
+.discord {
+  background: url("img/fondo_discord.jpg") no-repeat center center/cover;
+}
+
+.animaciones {
+  background: url("img/fondo_animaciones.jpg") no-repeat center center/cover;
+}
+
+.imagen {
+  max-width: 340px;
+  margin: 18px;
+  border-radius: 14px;
+  border: 4px solid transparent;
+  animation: rgbBorder 3s linear infinite;
+  box-shadow: 0 0 20px #0ff;
+  transition: transform 0.3s;
+}
+
+.imagen:hover {
+  transform: scale(1.08);
+}
+
+@keyframes rgbBorder {
+  0% { border-color: #ff0000; }
+  25% { border-color: #00ff00; }
+  50% { border-color: #0000ff; }
+  75% { border-color: #ff00ff; }
+  100% { border-color: #ff0000; }
+}
+
+@media (max-width: 768px) {
+  .sidebar.active ~ .content {
+    margin-left: 0;
+  }
+}
+
+.botones-extras {
+  display: flex;
+  justify-content: center;
+  gap: 200px;
+  margin: 200px 0;
+  flex-wrap: wrap;
+}
+
+.boton-extra {
+  width: 400px;
+  height: 400px;
+  border-radius: 25px;
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  border: 6px solid transparent;
+  animation: rgbBorder 4s linear infinite;
+  box-shadow: 0 0 40px rgba(0,255,255,0.5);
+  transition: transform 0.3s ease;
+}
+
+.boton-extra:hover {
+  transform: scale(1.1);
+}
+
+.boton-extra img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.75);
+}
+
+.boton-extra span {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #0ff;
+  text-shadow: 0 0 15px #000;
+}
+
+.recuadro {
+  display: none;
+  background: rgba(15, 15, 30, 0.95);
+  border: 3px solid transparent;
+  border-radius: 15px;
+  padding: 25px;
+  width: 400px;
+  margin: 20px auto;
+  color: #fff;
+  animation: rgbBorder 4s linear infinite;
+  box-shadow: 0 0 20px rgba(0,255,255,0.4);
+}
+
+.recuadro h3 {
+  color: #0ff;
+  text-shadow: 0 0 10px #0ff;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: linear-gradient(270deg, #ff0000, #00ffea, #0000ff, #ff00ff, #00ff00);
+  background-size: 1200% 1200%;
+  animation: fondoRGB 25s ease infinite;
+  z-index: -2; 
+  opacity: 0.2; 
+}
+
+.fondo-particulas {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: url("https://www.transparenttextures.com/patterns/stardust.png");
+  opacity: 0.25;
+  z-index: -1;
+  pointer-events: none;
+}
+
+@keyframes fondoRGB {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+#videoFondo {
+  position: center;
+  top: 0;
+  left: 0;
+  width: 90%;
+  height: 90%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* ==== CONTENEDOR DEL VIDEO ==== */
+.video-contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 80px;
+}
+
+/* ==== VIDEO CON BORDE RGB ==== */
+.video-contenedor video {
+  width: 900px; /* Puedes ajustar el tamaño del video */
+  height: auto;
+  border-radius: 20px;
+  border: 6px solid transparent;
+  animation: rgbBorder 4s linear infinite;
+  box-shadow: 0 0 50px rgba(0,255,255,0.6);
+}
+
+/* === ESTILOS EXCLUSIVOS PARA LA PÁGINA DE AMERICAN TRUCK === */
+
+.american-box {
+  max-width: 850px;
+  margin: 60px auto;
+  padding: 20px;
+  border-radius: 25px;
+  border: 6px solid transparent;
+  background: linear-gradient(#000000, #050015) padding-box,
+              linear-gradient(90deg, #00ffff, #ff00ff, #00ffea, #0000ff) border-box;
+  box-shadow: 0 0 25px #00ffff, 0 0 40px #ff00ff;
+  animation: americanRGB 6s linear infinite;
+  text-align: center;
+}
+
+@keyframes americanRGB {
+  0% { box-shadow: 0 0 25px #00ffff, 0 0 40px #ff00ff; }
+  50% { box-shadow: 0 0 35px #ff00ff, 0 0 55px #00ffff; }
+  100% { box-shadow: 0 0 25px #00ffff, 0 0 40px #ff00ff; }
+}
+
+/* Carrusel de American Truck */
+.american-box .carousel {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.american-box .carousel-container img {
+  width: 100%;
+  height: auto;
+  display: none;
+  border-radius: 20px;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.american-box .carousel-container img:hover {
+  transform: scale(1.04);
+  opacity: 0.9;
+}
+
+/* Botones del carrusel */
+.american-box button.prev,
+.american-box button.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  border: 2px solid #0ff;
+  color: #fff;
+  font-size: 2rem;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.american-box button.prev:hover,
+.american-box button.next:hover {
+  background: #00ffff;
+  color: #000;
+  box-shadow: 0 0 20px #ff00ff, 0 0 30px #00ffff;
+}
+
+.american-box button.prev { left: 10px; }
+.american-box button.next { right: 10px; }
+
+.american-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: 80px;
+  padding: 20px;
+}
+
+.american-box h1 {
+  color: #ffffff;
+  font-size: 2.5rem;
+  text-shadow: 0 0 15px #00ffff, 0 0 30px #ff00ff;
+  margin-bottom: 25px;
+  animation: glowTitle 3s infinite alternate;
+}
+
+@keyframes glowTitle {
+  from { text-shadow: 0 0 10px #00ffff, 0 0 20px #ff00ff; }
+  to { text-shadow: 0 0 30px #ff00ff, 0 0 60px #00ffff; }
+}
+
+.american-box p {
+  font-size: 1.3rem;
+  color: #e6e6e6;
+  max-width: 800px;
+  margin-top: 20px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* === APARTADO DE NOTICIAS MEJORADO === */
+.noticias {
+  background: url("img/fondo3.jpg") no-repeat center center/cover;
+  min-height: 140vh;
+  padding: 100px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.noticias h2 {
+  font-size: 3rem;
+  color: #00ffff;
+  text-shadow: 0 0 20px #00ffff, 0 0 40px #ff00ff;
+  margin-bottom: 40px;
+  animation: glowTitle 3s infinite alternate;
+}
+
+.noticias p {
+  font-size: 1.5rem;
+  color: #f0f0f0;
+  max-width: 900px;
+  line-height: 1.8;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 25px 30px;
+  border-radius: 15px;
+  border: 4px solid transparent;
+  animation: rgbBorder 5s linear infinite;
+  box-shadow: 0 0 25px rgba(0,255,255,0.5);
+}
+/* ====== ESTILO PARA LA SECCIÓN DE NOTICIAS (AGRANDADO) ====== */
+
+.noticia-card {
+  width: 800px;  /* 🔥 Más ancho */
+  height: 450px; /* 🔥 Más alto */
+  border-radius: 25px;
+  overflow: hidden;
+  box-shadow: 0 0 25px rgb(0, 255, 255),
+              0 0 45px rgb(255, 0, 255);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000000a0;
+  margin: 40px auto; /* Centrado */
+}
+
+.noticia-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 25px;
+  transition: transform 0.3s ease;
+}
+
+.noticia-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 35px rgb(0, 255, 255),
+              0 0 65px rgb(255, 0, 255);
+}
+
+.noticia-card:hover img {
+  transform: scale(1.08);
+}
+/* ==== SECCIÓN DE NOTICIAS MEJORADA Y AGRANDADA ==== */
+
+.noticias {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 140vh; /* 🔥 más alto que antes */
+  padding-bottom: 100px;
+}
+
+/* Recuadro de texto de “Últimas novedades…” más grande */
+.noticias .recuadro {
+  width: 70%;
+  font-size: 1.5rem;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.8);
+  border: 5px solid transparent;
+  animation: rgbBorder 3s linear infinite;
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.7);
+}
+
+/* 🔥 Contenedor del recuadro de Mad Max (más grande y centrado) */
+.noticia-contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 60px;
+  width: 100%;
+}
+
+/* 🔥 Tarjeta del juego Mad Max más grande */
+.noticia-card {
+  width: 950px;   /* antes 800px */
+  height: 550px;  /* antes 450px */
+  border-radius: 25px;
+  overflow: hidden;
+  border: 6px solid transparent;
+  animation: rgbBorder 4s linear infinite;
+  box-shadow: 0 0 45px #00ffff, 0 0 75px #ff00ff;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.noticia-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 55px #00ffff, 0 0 90px #ff00ff;
+}
+
+/* Imagen de Mad Max */
+.noticia-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 25px;
+  filter: brightness(0.9);
+  transition: transform 0.4s ease;
+}
+
+.noticia-card img:hover {
+  transform: scale(1.05);
+}
+
+.link-button {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.link-button button {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.link-button button:hover {
+  background: linear-gradient(90deg, #0072ff, #00c6ff);
+  transform: scale(1.05);
+}

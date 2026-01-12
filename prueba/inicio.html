@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Web Gamer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+  <nav id="sidebar" class="sidebar">
+    <a href="#inicio">Inicio</a>
+    <a href="#juegos">Juegos</a>
+    <a href="#noticias">Noticias</a>
+    <a href="#animaciones">Animaciones</a>
+    <a href="#discord">Discord</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <main class="content">
+    <section id="inicio" class="section inicio">
+      <h1>Bienvenido a Mi Web Gamer 🎮</h1>
+        <div class="video-contenedor">
+          <video src="videos/intro_kraks.webm" autoplay muted loop></video>
+        </div>
+ 
+      <p>Explora el mundo de los videojuegos con un estilo futurista.</p>
+    </section>
+
+    <section id="juegos" class="section juegos">
+      <h2>Juegos</h2>
+      <p>ultimos jugeos subidos a la Web.</p>
+
+      <a href="american.html"><img src="img/game3.jpg" alt="American Truck" class="imagen"></a>
+      <a href="euro_truck.html"><img src="img/game4.jpg" alt="Euro Truck" class="imagen"></a>
+      <a href="gtav.html"><img src="img/game2.jpg" alt="GTA 5" class="imagen"></a>
+      <a href="left4dead2.html"><img src="img/game5.jpg" alt="Left 4 Dead 2" class="imagen"></a>
+      <a href="left4dead.html"><img src="img/game6.jpg" alt="Left 4 Dead" class="imagen"></a>
+      <a href="mad_max.html"><img src="img/game1.jpg" alt="Mad Max" class="imagen"></a>
+    </section>
+
+    <section id="noticias" class="section noticias">
+        <h1>Noticias</h1>
+      <div class="recuadro">
+         <h3>Últimas novedades de los juegos publicados</h3>
+      </div>
+
+      <div class="noticia-contenedor">
+        <a href="noticias.html" class="noticia-card">
+          <img src="img/noticias.jpg" alt="noticias">
+        </a>
+      </div>
+    </section>
+
+    <section id="animaciones" class="section animaciones">
+      <h1>Animaciones</h1>
+      <div class="recuadro">
+        <h3>Explora animaciones creadas por la comunidad gamer</h3>
+      </div>
+      <div class="noticia-contenedor">
+        <a href="animaciones.html" class="noticia-card">
+          <img src="img/animaciones.jpg" alt="Animaciones">
+        </a>
+      </div>
+    </section>
+
+    <!-- 🔥 NUEVA SECCIÓN DISCORD -->
+    <section id="discord" class="section discord">
+      <h1>Discord</h1>
+      <div class="recuadro">
+        <h3>Únete al servidor oficial de la comunidad gamer</h3>
+      </div>
+      <div class="noticia-contenedor">
+        <a href="discord.html" class="noticia-card">
+          <img src="img/discord.jpg" alt="Discord">
+        </a>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contacto">
+      <h2>Contacto</h2>
+      <p>Puedes agregar aquí un formulario o tus redes sociales.</p>
+    
+      <div class="botones-extras">
+        <a href="formulario.html" class="boton-extra">
+          <img src="img/formulario.jpg" alt="Formulario">
+          <span>Formulario para servidores de MF</span>
+        </a>
+
+        <a href="contacto.html" class="boton-extra">
+          <img src="img/contacto.jpg" alt="contacto">
+          <span>contacto</span>
+        </a>
+      </div>
+    </section>
+    
+  </main>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("sidebar").classList.toggle("active");
+    }
+  </script>
+  <div class="fondo-particulas"></div>
+
+</body>
+</html>

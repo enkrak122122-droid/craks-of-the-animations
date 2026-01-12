@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Video Intro</title>
+  <link rel="stylesheet" href="video.css">
+</head>
+<body>
+
+  <video autoplay muted loop id="videoFondo">
+    <source src="videos/intro_kraks.webm" type="video/mp4">
+    Tu navegador no soporta el video.
+  </video>
+
+  <div class="contenido">
+    <h1>Bienvenido a Krak's of the Games</h1>
+    <button onclick="entrar()">Entrar a la página</button>
+  </div>
+
+  <script>
+    function entrar() {
+      window.location.href = "inicio.html";
+    }
+  </script>
+
+</body>
+</html>
